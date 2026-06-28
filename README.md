@@ -13,6 +13,7 @@ This project features a passive phone amplifier that uses zero  electronics to a
 - Minimalist design 
 - Includes a catchall tray on top for car keys, spare change, etc.
 - Demonstrates The Funnel Effect effectively
+- One size fits all (fits most phones)
 
 ## Parts
 
